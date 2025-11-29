@@ -1,0 +1,7 @@
+{
+  "name": "X-Port XR",
+  "description": "A next-generation teleportation interface designed for Meta Quest 3 and WebXR. Generate immersive 3D spherical scenes, animate memories with Veo, and converse with a sentient travel AI using Gemini Live.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
